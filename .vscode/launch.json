@@ -1,0 +1,30 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "bootstrap_sync",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/myshopmadeeasy/tools/bootstrap_sync.py",
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}/src"
+      },
+      "console": "integratedTerminal",
+      "python": "/Users/danielvanderent/PycharmProjects/myshopmadeeasy/.venv/bin/python"
+    },
+    {
+      "name": "run_main",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/myshopmadeeasy/main.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      },
+      "python": "${workspaceFolder}/.venv/bin/python"
+    }
+  ]
+
+}
